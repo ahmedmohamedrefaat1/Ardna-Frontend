@@ -268,11 +268,10 @@ All 14 unit tests (`tests/scoring.test.mjs`, `tests/geo.test.mjs`, `tests/data-i
 
 ---
 
-## Author & Attribution
+## Author & Contact
 
-**Prepared for Portfolio Publication by:**
-- **Ahmed Mohamed Refaat**
-- GitHub: [https://github.com/ahmedmohamedrefaat1](https://github.com/ahmedmohamedrefaat1)
-- LinkedIn: [https://www.linkedin.com/in/ahmedmohamedrefaat1/](https://www.linkedin.com/in/ahmedmohamedrefaat1/)
+**Ahmed Mohamed Refaat** ·
+[LinkedIn](https://www.linkedin.com/in/ahmedmohamedrefaat1/) ·
+[GitHub](https://github.com/ahmedmohamedrefaat1)
 
 *Built in the context of the NASA Space Apps Challenge 2026 — Field Shift: Adapting Farms with NASA Data. Not affiliated with or endorsed by NASA.*
